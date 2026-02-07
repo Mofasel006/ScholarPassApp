@@ -1,6 +1,6 @@
 # ScholarPass Frontend
 
-AI-powered personalized learning platform: skill assessments, learning roadmaps, study buddies, and video study sessions.
+AI-powered personalized learning platform (Edtech): skill assessments, learning roadmaps, study buddies, and video study sessions.
 
 ## Getting started
 
